@@ -1,0 +1,107 @@
+{
+  "users": [
+    {
+      "username": "Account A",
+      "password": "123456789",
+      "email": "accountA@gmail.com",
+      "id": "d5JTEIHobR4"
+    },
+    {
+      "username": "Account B",
+      "password": "123456789",
+      "email": "accountB@gmail.com",
+      "id": "gG0oY3iS4ww"
+    }
+  ],
+  "tasks": [
+    {
+      "userId": "d5JTEIHobR4",
+      "title": "HTML 5 and CSS3 completed",
+      "description": "i have completed the basic and fundamentals of HTML5 and CSS3",
+      "status": "Pending",
+      "priority": "High",
+      "id": "oP-i9yYFduc"
+    },
+    {
+      "userId": "d5JTEIHobR4",
+      "title": "JavaScript completed",
+      "description": "i have successfully completed JavaScript  foundation , basic to ES features",
+      "status": "Pending",
+      "priority": "Medium",
+      "id": "4Nqj5yoXZvQ"
+    },
+    {
+      "userId": "gG0oY3iS4ww",
+      "title": "Hooks completed in React.js",
+      "description": "successfully completed all the React hooks like state, effect, ref, memo, callback, contextApi",
+      "status": "Completed",
+      "priority": "Low",
+      "id": "7uWaHRvhctE"
+    },
+    {
+      "userId": "d5JTEIHobR4",
+      "title": "backend is still processing",
+      "description": "yet to learn the backend technoogies like node, express and mongodb",
+      "status": "Completed",
+      "priority": "Low",
+      "id": "3EHO45Zhrqg"
+    },
+    {
+      "userId": "gG0oY3iS4ww",
+      "title": "willing to learn rust",
+      "description": "rust is one of the good language",
+      "status": "Pending",
+      "priority": "Medium",
+      "id": "imeTrOk-mi8"
+    },
+    {
+      "userId": "d5JTEIHobR4",
+      "title": "learn python",
+      "description": "python is a one on of the booming language",
+      "status": "Pending",
+      "priority": "High",
+      "id": "xeLVeOvTXQ8"
+    },
+    {
+      "userId": "d5JTEIHobR4",
+      "title": "java",
+      "description": "java is one of the worst language and it is very difficult",
+      "status": "Completed",
+      "priority": "Medium",
+      "id": "obOBs0Qm-iw"
+    },
+    {
+      "userId": "gG0oY3iS4ww",
+      "title": "python",
+      "description": "",
+      "status": "Pending",
+      "priority": "Medium",
+      "id": "ahRBafB-OGk"
+    },
+    {
+      "userId": "d5JTEIHobR4",
+      "title": "python",
+      "description": "",
+      "status": "Completed",
+      "priority": "High",
+      "id": "5IWh3lufuuk"
+    },
+    {
+      "userId": "gG0oY3iS4ww",
+      "title": "buy a new laptop",
+      "description": "i am thinking of buying mackbook air for this time",
+      "status": "Pending",
+      "priority": "Medium",
+      "id": "wwMKZSQSYAU"
+    },
+    {
+      "userId": "gG0oY3iS4ww",
+      "title": "buy a new mobile",
+      "description": "once i get the job i will by a new bike and mobile",
+      "status": "Pending",
+      "priority": "Medium",
+      "id": "-SUYxTXZt_k"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
