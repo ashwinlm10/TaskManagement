@@ -37,7 +37,7 @@ const Signup = () => {
     }
 
     axios
-      .get("http://https://taskmanagement-661z.onrender.com//users")
+      .get("https://taskmanagement-661z.onrender.com//users")
       .then((res) => {
         const existingUser = res.data.find(
           (user) =>
@@ -65,10 +65,7 @@ const Signup = () => {
         };
 
         axios
-          .post(
-            "http://https://taskmanagement-661z.onrender.com//users",
-            newUsers,
-          )
+          .post("https://taskmanagement-661z.onrender.com//users", newUsers)
           .then((res) => {
             console.log(res.data);
             alert("Signup successful!");

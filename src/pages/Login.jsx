@@ -23,7 +23,7 @@ const Login = () => {
     }
 
     axios
-      .get("http://https://taskmanagement-661z.onrender.com//users")
+      .get("https://taskmanagement-661z.onrender.com//users")
       .then((res) => {
         // console.log(res.data);
         const loggedUser = res.data.find(
