@@ -11,6 +11,12 @@
       "password": "123456789",
       "email": "accountB@gmail.com",
       "id": "gG0oY3iS4ww"
+    },
+    {
+      "username": "adithya",
+      "password": "123456789",
+      "email": "adithya@gmail.com",
+      "id": "r5aq0h7-TDc"
     }
   ],
   "tasks": [
@@ -101,6 +107,14 @@
       "status": "Pending",
       "priority": "Medium",
       "id": "-SUYxTXZt_k"
+    },
+    {
+      "userId": "r5aq0h7-TDc",
+      "title": "BBA ShortList",
+      "description": "currently i am studting MBA in JNNCE in shivamogga",
+      "status": "Pending",
+      "priority": "High",
+      "id": "ie-KDMU9kxo"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
