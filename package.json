@@ -8,7 +8,7 @@
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "server": "json-server backend/db.js --host 0.0.0.0 --port $PORT"
+    "server": "json-server backend/db.json --host 0.0.0.0 --port $PORT"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.3",
