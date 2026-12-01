@@ -19,9 +19,12 @@ const Dashboard = () => {
     const newStatus = task.status === "Pending" ? "Completed" : "Pending";
 
     axios
-      .patch(`http://localhost:5000/tasks/${task.id}`, {
-        status: newStatus,
-      })
+      .patch(
+        `http://https://taskmanagement-661z.onrender.com//tasks/${task.id}`,
+        {
+          status: newStatus,
+        },
+      )
       .then((res) => {
         const updatedTasks = tasks.map((item) =>
           item.id === task.id ? res.data : item,
@@ -42,7 +45,7 @@ const Dashboard = () => {
     //! get the data from the backend
     axios
 
-      .get("http://localhost:5000/tasks")
+      .get("http://https://taskmanagement-661z.onrender.com//tasks")
       .then((res) => {
         // console.log("Logged-in user:", user);
         // console.log("Logged-in user ID:", user.id);
@@ -97,7 +100,10 @@ const Dashboard = () => {
       };
 
       axios
-        .patch(`http://localhost:5000/tasks/${editId}`, updatedTask)
+        .patch(
+          `http://https://taskmanagement-661z.onrender.com//tasks/${editId}`,
+          updatedTask,
+        )
         .then((res) => {
           const updatedTasks = tasks.map((task) =>
             task.id === editId ? res.data : task,
@@ -124,7 +130,7 @@ const Dashboard = () => {
 
       //! post method send data to the server
       axios
-        .post("http://localhost:5000/tasks", newTask)
+        .post("http://https://taskmanagement-661z.onrender.com//tasks", newTask)
         .then((res) => {
           console.log("3. Task saved:", res.data);
           console.log("4. User after saving:", user);
@@ -144,7 +150,7 @@ const Dashboard = () => {
   //! Delete task
   function deleteTask(id) {
     axios
-      .delete(`http://localhost:5000/tasks/${id}`)
+      .delete(`http://https://taskmanagement-661z.onrender.com//tasks/${id}`)
       .then(() => {
         const updatedTasks = tasks.filter((task) => task.id !== id);
         setTasks(updatedTasks);

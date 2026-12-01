@@ -9,9 +9,9 @@ const Signup = () => {
   const [password, setPassword] = useState("");
   const [cnfPassword, setcnfPassword] = useState("");
 
-  const {setUser} = useContext(AuthContext)
+  const { setUser } = useContext(AuthContext);
 
-  const navigate = useNavigate()
+  const navigate = useNavigate();
 
   const handleSignup = (e) => {
     e.preventDefault();
@@ -37,7 +37,7 @@ const Signup = () => {
     }
 
     axios
-      .get("http://localhost:5000/users")
+      .get("http://https://taskmanagement-661z.onrender.com//users")
       .then((res) => {
         const existingUser = res.data.find(
           (user) =>
@@ -65,7 +65,10 @@ const Signup = () => {
         };
 
         axios
-          .post("http://localhost:5000/users", newUsers)
+          .post(
+            "http://https://taskmanagement-661z.onrender.com//users",
+            newUsers,
+          )
           .then((res) => {
             console.log(res.data);
             alert("Signup successful!");
@@ -74,8 +77,8 @@ const Signup = () => {
             setEmail("");
             setPassword("");
             setcnfPassword("");
-            setUser(null)
-            navigate("/login")
+            setUser(null);
+            navigate("/login");
           })
           .catch((err) => {
             console.log(err);
